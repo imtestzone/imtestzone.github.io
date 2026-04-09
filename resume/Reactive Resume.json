@@ -1,0 +1,400 @@
+{
+  "basics": {
+    "customFields": [],
+    "email": "anusha.trina08@gmail.com",
+    "headline": "Software Development Engineer (SDE) or Machine Learning Engineer",
+    "location": "KOLKATA, WEST BENGAL, 700122",
+    "name": "ANUSHA NATH",
+    "phone": "8335829817",
+    "website": {
+      "label": "",
+      "url": ""
+    }
+  },
+  "customSections": [],
+  "metadata": {
+    "css": {
+      "enabled": false,
+      "value": ""
+    },
+    "design": {
+      "colors": {
+        "background": "rgba(255, 255, 255, 1)",
+        "primary": "rgba(220, 38, 38, 1)",
+        "text": "rgba(0, 0, 0, 1)"
+      },
+      "level": {
+        "icon": "star",
+        "type": "circle"
+      }
+    },
+    "layout": {
+      "pages": [
+        {
+          "fullWidth": false,
+          "main": [
+            "profiles",
+            "summary",
+            "education",
+            "experience",
+            "projects",
+            "volunteer",
+            "references"
+          ],
+          "sidebar": [
+            "skills",
+            "certifications",
+            "awards",
+            "languages",
+            "interests",
+            "publications"
+          ]
+        }
+      ],
+      "sidebarWidth": 35
+    },
+    "notes": "",
+    "page": {
+      "format": "a4",
+      "gapX": 4,
+      "gapY": 6,
+      "hideIcons": false,
+      "locale": "en-US",
+      "marginX": 14,
+      "marginY": 12
+    },
+    "template": "leafish",
+    "typography": {
+      "body": {
+        "fontFamily": "IBM Plex Serif",
+        "fontSize": 10,
+        "fontWeights": [
+          "400",
+          "500"
+        ],
+        "lineHeight": 1.5
+      },
+      "heading": {
+        "fontFamily": "IBM Plex Serif",
+        "fontSize": 14,
+        "fontWeights": [
+          "600"
+        ],
+        "lineHeight": 1.5
+      }
+    }
+  },
+  "picture": {
+    "aspectRatio": 1,
+    "borderColor": "rgba(0, 0, 0, 0.5)",
+    "borderRadius": 0,
+    "borderWidth": 0,
+    "hidden": false,
+    "rotation": 0,
+    "shadowColor": "rgba(0, 0, 0, 0.5)",
+    "shadowWidth": 0,
+    "size": 80,
+    "url": "https://rxresu.me/uploads/019bef97-708b-76fb-8503-97ca28586e6e/pictures/1775555880828.webp"
+  },
+  "sections": {
+    "awards": {
+      "columns": 1,
+      "hidden": false,
+      "items": [],
+      "title": "Awards"
+    },
+    "certifications": {
+      "columns": 1,
+      "hidden": false,
+      "items": [],
+      "title": "Certifications"
+    },
+    "education": {
+      "columns": 1,
+      "hidden": false,
+      "items": [
+        {
+          "area": "Electronics and Communication Engineering",
+          "degree": "B.Tech",
+          "description": "\u003cul\u003e\u003cli\u003e\u003cstrong\u003eComputer Science Fundamentals:\u003c/strong\u003e Data Structures \u0026 Algorithms, Operating Systems, Database Management Systems, Object-Oriented Programming, Computer Networks.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eMachine Learning \u0026 AI:\u003c/strong\u003e Machine Learning Algorithms, Deep Learning Basics, Computer Vision Applications, NLP Fundamentals.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eElectronics \u0026 Communication:\u003c/strong\u003e Digital Electronics, Analog Electronics, VLSI Design, Microprocessors \u0026 Microcontrollers.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eMathematics:\u003c/strong\u003e Linear Algebra, Probability \u0026 Statistics, Discrete Mathematics, Numerical Methods.\u003c/li\u003e\u003c/ul\u003e",
+          "grade": "",
+          "hidden": false,
+          "id": "28169994-3705-4c07-ba71-6c7017ef842c",
+          "location": "Kolkata, India",
+          "period": "Expected in 2026",
+          "school": "Heritage Institute of Technology",
+          "website": {
+            "label": "",
+            "url": ""
+          }
+        }
+      ],
+      "title": "EDUCATION"
+    },
+    "experience": {
+      "columns": 1,
+      "hidden": false,
+      "items": [
+        {
+          "company": "Sasken Technologies",
+          "description": "\u003cul\u003e\u003cli\u003eWorked on a cutting-edge computer vision project focusing on real-time object detection and depth estimation.\u003c/li\u003e\u003cli\u003eApplied advanced YOLO (You Only Look Once) algorithms, including YOLOv5, YOLOv8, and experimented with YOLO-NAS and YOLOv11 variants for high-performance object detection tasks.\u003c/li\u003e\u003cli\u003eTrained our own models and made them work from scratch.\u003c/li\u003e\u003cli\u003eApplied other ML/AI techniques such as convolutional neural networks (CNNs) for image segmentation.\u003c/li\u003e\u003cli\u003eDocumented and presented findings, showcasing proficiency in Python, OpenCV, and other frameworks.\u003c/li\u003e\u003c/ul\u003e",
+          "hidden": false,
+          "id": "3196c810-637e-4688-9d6f-29d95f87b891",
+          "location": "Kolkata, IN",
+          "period": "06/2025 – 07/2025",
+          "position": "INTERNSHIP",
+          "roles": [],
+          "website": {
+            "label": "",
+            "url": ""
+          }
+        }
+      ],
+      "title": "EXPERIENCE"
+    },
+    "interests": {
+      "columns": 1,
+      "hidden": false,
+      "items": [
+        {
+          "hidden": false,
+          "icon": "",
+          "id": "7712c453-394e-4f05-89f4-2a6288921867",
+          "keywords": [
+            "Knowledge sharing",
+            "Open-source contributions",
+            "Hackathons",
+            "Tech meetups"
+          ],
+          "name": "Tech Community Engagement"
+        },
+        {
+          "hidden": false,
+          "icon": "",
+          "id": "8812c994-394e-4f05-89f4-2a6288921867",
+          "keywords": [
+            "Mathematical modeling",
+            "Probability",
+            "Data-driven decision making"
+          ],
+          "name": "Mathematics \u0026 Data"
+        },
+        {
+          "hidden": false,
+          "icon": "",
+          "id": "9912c776-394e-4f05-89f4-2a6288921867",
+          "keywords": [
+            "Healthy lifestyle",
+            "Physical fitness"
+          ],
+          "name": "Fitness \u0026 Well-being"
+        },
+        {
+          "hidden": false,
+          "icon": "",
+          "id": "1012c882-394e-4f05-89f4-2a6288921867",
+          "keywords": [
+            "Presentations",
+            "Explaining technical topics",
+            "Collaborative teamwork"
+          ],
+          "name": "Public Speaking \u0026 Communication"
+        }
+      ],
+      "title": "PASSION"
+    },
+    "languages": {
+      "columns": 1,
+      "hidden": false,
+      "items": [
+        {
+          "fluency": "Proficient (C2)",
+          "hidden": false,
+          "id": "6299c811-394e-4f05-89f4-2a6288921867",
+          "language": "English",
+          "level": 5
+        },
+        {
+          "fluency": "Proficient (C2)",
+          "hidden": false,
+          "id": "3192c945-394e-4f05-89f4-2a6288921867",
+          "language": "Hindi",
+          "level": 5
+        }
+      ],
+      "title": "LANGUAGES"
+    },
+    "profiles": {
+      "columns": 1,
+      "hidden": false,
+      "items": [
+        {
+          "hidden": false,
+          "icon": "",
+          "id": "7662c453-6254-47f6-b18a-f5b28d9c1598",
+          "network": "Linkedin",
+          "username": "anusha-nath-8b7aba253",
+          "website": {
+            "label": "",
+            "url": "https://linkedin.com/in/anusha-nath-8b7aba253"
+          }
+        },
+        {
+          "hidden": false,
+          "icon": "",
+          "id": "c6a1e354-9481-4222-9011-9f939e17094b",
+          "network": "Github",
+          "username": "Trina08",
+          "website": {
+            "label": "",
+            "url": "https://github.com/Trina08"
+          }
+        }
+      ],
+      "title": "Profiles"
+    },
+    "projects": {
+      "columns": 1,
+      "hidden": false,
+      "items": [
+        {
+          "description": "\u003cp\u003eDeveloped a real-time on-screen keyboard using OpenCV and MediaPipe, detecting hand landmarks to map finger gestures to virtual keypresses. Enabled hands-free text entry using computer vision and Python.\u003c/p\u003e",
+          "hidden": false,
+          "id": "f51f7823-394e-4f05-89f4-2a6288921867",
+          "name": "Virtual Keyboard",
+          "period": "",
+          "website": {
+            "label": "",
+            "url": ""
+          }
+        },
+        {
+          "description": "\u003cp\u003eBuilt an air-drawing application using OpenCV and MediaPipe, recognizing hand gestures to draw on the screen in real time, with multiple colors and smooth stroke rendering.\u003c/p\u003e",
+          "hidden": false,
+          "id": "522964e5-9c9e-4e4f-b648-9366df215ec0",
+          "name": "Virtual Drawing Board",
+          "period": "",
+          "website": {
+            "label": "",
+            "url": ""
+          }
+        },
+        {
+          "description": "\u003cp\u003eCreated a regression-based ML model in Python using scikit-learn to predict house prices based on features like location, area, and number of rooms.\u003c/p\u003e",
+          "hidden": false,
+          "id": "3199c09c-3088-4903-8d07-2a5b6c97a229",
+          "name": "House Price Prediction Model",
+          "period": "",
+          "website": {
+            "label": "",
+            "url": ""
+          }
+        },
+        {
+          "description": "\u003cp\u003eBuilt an AI-powered SQL analytics assistant using FastAPI, Uvicorn, Gemini AI, and PostgreSQL, enabling natural language to SQL translation with secure query execution via SQLAlchemy. Designed an intelligent dashboard using Streamlit for interactive business insights.\u003c/p\u003e\u003cp\u003e\u003cstrong\u003eTech Stack:\u003c/strong\u003e Python, FastAPI, Uvicorn, Gemini AI, PostgreSQL, SQLAlchemy, Streamlit\u003c/p\u003e",
+          "hidden": false,
+          "id": "6701c953-b09e-4e94-a745-f9338f97a812",
+          "name": "AI SQL Business Assistant",
+          "period": "",
+          "website": {
+            "label": "",
+            "url": ""
+          }
+        }
+      ],
+      "title": "PROJECTS"
+    },
+    "publications": {
+      "columns": 1,
+      "hidden": false,
+      "items": [],
+      "title": "Publications"
+    },
+    "references": {
+      "columns": 1,
+      "hidden": false,
+      "items": [],
+      "title": "References"
+    },
+    "skills": {
+      "columns": 1,
+      "hidden": false,
+      "items": [
+        {
+          "hidden": false,
+          "icon": "",
+          "id": "8902c611-394e-4f05-89f4-2a6288921867",
+          "keywords": [
+            "Python",
+            "C/C++"
+          ],
+          "level": 0,
+          "name": "Programming Languages",
+          "proficiency": ""
+        },
+        {
+          "hidden": false,
+          "icon": "",
+          "id": "5512c123-394e-4f05-89f4-2a6288921867",
+          "keywords": [
+            "Regression",
+            "Classification",
+            "Clustering",
+            "Deep learning architectures",
+            "YOLO (v5, v8, NAS, v11)"
+          ],
+          "level": 0,
+          "name": "Machine Learning \u0026 AI",
+          "proficiency": ""
+        },
+        {
+          "hidden": false,
+          "icon": "",
+          "id": "2291c994-394e-4f05-89f4-2a6288921867",
+          "keywords": [
+            "NumPy",
+            "Pandas",
+            "Matplotlib",
+            "Seaborn",
+            "Exploratory data analysis (EDA)",
+            "ML workflows"
+          ],
+          "level": 0,
+          "name": "Data Science \u0026 Analysis",
+          "proficiency": ""
+        },
+        {
+          "hidden": false,
+          "icon": "",
+          "id": "1192c745-394e-4f05-89f4-2a6288921867",
+          "keywords": [
+            "OpenCV",
+            "MediaPipe",
+            "Image segmentation",
+            "Object tracking",
+            "Gesture recognition",
+            "Edge deployment",
+            "Depth estimation",
+            "Stereo vision"
+          ],
+          "level": 0,
+          "name": "Computer Vision",
+          "proficiency": ""
+        }
+      ],
+      "title": "TECHNICAL SKILLS"
+    },
+    "volunteer": {
+      "columns": 1,
+      "hidden": false,
+      "items": [],
+      "title": "Volunteer"
+    }
+  },
+  "summary": {
+    "columns": 1,
+    "content": "To obtain a challenging position as a Software Development Engineer (SDE) or Machine Learning Engineer, where I can apply my strong programming skills and deep understanding of AI, computer vision, and data-driven solutions to solve complex Problems. I am eager to contribute to innovative projects that combine robust software engineering with advanced machine learning techniques, while continuously learning and growing as a technology professional. I am a Fast learner with a self-driven, high-ownership mindset, experienced in quickly mastering new tools, products, and technologies to meet customer requirement. I am skilled in relationship building, follow-ups, technical support, and long-term account retention, ensuring both pre-sales and post-sales success. I am Competitive and target-oriented, with demonstrated discipline through independent project execution, deadline ownership, and continuous upskilling in advanced engineering domains.",
+    "hidden": false,
+    "title": "CAREER OBJECTIVE"
+  }
+}
